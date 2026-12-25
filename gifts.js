@@ -1,4 +1,4 @@
-/* Champion Kit: Aunt Chris's 5 progressive Hall of Fame gear pieces, 25 Scripture & Wisdom gems, and 1-4 players on one screen. */
+/* Champion Kit: Aunt Chris's 5 progressive Hall of Fame gear pieces, 25 wisdom gems, and 1-4 players on one screen. */
 const Gifts=(()=>{
  const outfit=[
   {n:4,name:'Pro Court Sneakers',say:"First up: your Pro Court Sneakers. Every championship starts from the ground up—and keeps your toes safely out of the kitchen!",words:'Every championship starts from the ground up — toes safely out of the kitchen!'},

@@ -233,3 +233,14 @@ body[data-screen=theater] #stage{width:min(1100px,100%);flex:1}
 @media(min-width:681px) and (min-height:561px) and (max-height:720px){.theater{padding:10px 20px}.theater h1{margin-bottom:8px}.show-row{max-width:min(820px,calc((100svh - 335px)*1.9))}}
 @media(max-width:680px) and (max-height:760px){.show-row{max-width:78%}.theater h1{margin-bottom:7px;font-size:25px}.theater .primary{min-height:50px}body[data-screen=home] .castle-menu .panel-heading{margin-bottom:5px}.home-extras,.castle-menu .difficulty{margin-top:6px}.theater-button{min-height:44px}}
 @media(min-width:681px) and (min-height:721px){.royal-coronation .gift-stage{height:clamp(110px,calc(100svh - 625px),460px)}}
+
+/* Longer names than the original game: keep every screen on one page */
+@media(max-width:680px){
+ .brand,.brand *{min-width:0}.brand{font-size:15px!important;line-height:1.1}.brand span,.brand strong,.brand b{font-size:15px!important}
+ .reward-ceremony h1,.reward-ceremony h2,.wardrobe h1{font-size:27px!important;line-height:1.08;margin:4px 0}
+ body .panel .wisdom{font-size:18px;padding:9px 16px 11px;margin:6px auto 8px}
+ .reward-ceremony .royal-reward{height:128px}
+ .outfit-item{font-size:10px;line-height:1.1}
+}
+@media(min-width:681px) and (max-height:830px){.reward-ceremony .royal-reward{height:22vh}body[data-screen=game] .board-panel{padding-top:9px;padding-bottom:8px}body[data-screen=game] .board-head{margin-bottom:8px}}
+@media(min-width:681px) and (max-height:560px){body[data-screen=game] .board-head{margin-bottom:2px}body[data-screen=game] .board-head h1{font-size:16px;line-height:1}body[data-screen=game] .board-head .eyebrow{display:none}body[data-screen=game] .board-panel{padding-top:2px;padding-bottom:2px}body[data-screen=game] #hint{min-height:36px;padding:4px 14px;font-size:14px}body[data-screen=game] .back-button{min-height:34px;padding:4px 12px}}
