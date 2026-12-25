@@ -4,7 +4,7 @@ const Gifts=(()=>{
   {n:4,name:'Pro Court Sneakers',say:"First up: your Pro Court Sneakers. Every championship starts from the ground up—and keeps your toes safely out of the kitchen!",words:'Every championship starts from the ground up — toes safely out of the kitchen!'},
   {n:6,name:'Hall of Fame Warm-Up Suit',say:"Next: your Hall of Fame Olympic Warm-Up Suit! Looking sharp in championship navy and gold—with just enough Cubs blue to make me smile.",words:'Championship navy and gold — with just enough Cubs blue to make Terry smile.'},
   {n:8,name:'Team Evon Victory Jacket',say:"Here's your Team Evon Olympic Victory Jacket! Draped over the shoulders of a pioneer who built courts and communities.",words:'Draped over the shoulders of a pioneer who built courts and communities.'},
-  {n:12,name:"Golden Founder's Paddle",say:"Now take your Golden Founder's Paddle! From the Women's Racquetball Hall of Fame to founding pickleball, nobody swings it better.",words:'From the Racquetball Hall of Fame to founding pickleball — nobody swings it better.'},
+  {n:12,name:"Golden Founder's Paddle",say:"Now take your Golden Founder's Paddle! From the Women's Racquetball Hall of Fame to founding the U.S. Open of Pickleball, nobody swings it better.",words:'From the Racquetball Hall of Fame to founding the US Open of Pickleball — nobody swings it better.'},
   {n:16,name:'Olympic Gold Laurel & Medal',say:"And finally, the Olympic Gold Laurel Crown and Hall of Fame Medal. You never needed gold to be my champion, Chris—you always were.",words:'You never needed gold to be our champion, Chris — you always were.'}
  ];
  const wisdom=[
@@ -37,7 +37,7 @@ const Gifts=(()=>{
     "Good company and a warm word from someone who loves you make every season brighter."
   ],
   [
-    "Strong and courageous—from the racquetball Hall of Fame to founding pickleball and every day since.",
+    "Strong and courageous—from the racquetball Hall of Fame to founding the U.S. Open of Pickleball, and every day since.",
     "Wherever the road goes, I'm right there in your corner—from Chicago to Boston and back.",
     "A joyful spirit is real competitive strength—nobody plays looser than someone who's grateful.",
     "One clear, steady step down the trail at a time—grace carries you the rest of the way.",

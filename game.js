@@ -396,7 +396,7 @@ function playerPicker(){return '<div class="player-picker" role="group" aria-lab
 const HOME_LINE="Welcome back to the Hall of Fame Pavilion, Chris! Pick your event—let's show 'em how a champion plays.";
 const INTRO_LINE="Hey sweetheart! It's Coach Terry. Your sister got you this memory game—so apparently she thinks your memory is going! Let's step onto the court and prove her wrong.";
 const WORLD_INTROS={
- court:"Welcome to the Hall of Fame Court, champ! From racquetball legend to pickleball founder—flip two cards and stay out of the kitchen!",
+ court:"Welcome to the Hall of Fame Court, champ! From racquetball legend to U.S. Open Pickleball founder—flip two cards and stay out of the kitchen!",
  ballpark:"Welcome to Wrigley versus Fenway! Cubs blue meets my Boston Red Sox. May the best ballpark win, babe!",
  sweets:"Welcome to Dad's Peanut and Candy Stand! Every sweet card here is a tribute to your dad's counter.",
  outdoors:"Welcome to Lake and Trail Adventures, sweetheart! Sun on the water, aviator shades on the bridge—flip two cards and enjoy the view!",

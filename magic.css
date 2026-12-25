@@ -1,6 +1,6 @@
 /* Cinematic polish and high-quality collectible card artwork */
 .magic-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:102}
-.card-back{background:url('assets/royal-card.jpg?v=c7') center/100% 100% no-repeat;box-shadow:0 5px 0 #273958,0 10px 17px #18264060,0 0 0 1px #d6b557;border:1px solid #ffdd98;overflow:hidden}
+.card-back{background:url('assets/royal-card.jpg?v=c8') center/100% 100% no-repeat;box-shadow:0 5px 0 #273958,0 10px 17px #18264060,0 0 0 1px #d6b557;border:1px solid #ffdd98;overflow:hidden}
 .card-back:before{inset:0;border:0;border-radius:inherit;background:linear-gradient(128deg,transparent 12%,#ffffff00 29%,#e1ebfb66 44%,#fffde98f 48%,#a0ddff55 52%,transparent 70%);transform:translateX(-150%);animation:card-glint 7s ease-in-out infinite;animation-delay:calc(var(--i)*-.4s);z-index:2}
 .card-back:after,.back-medallion,.back-star{display:none}
 .memory-card{transform-style:preserve-3d;transform-origin:center bottom;perspective:1200px;animation:royal-deal .65s cubic-bezier(.16,.83,.27,1.18) backwards;animation-delay:calc(var(--i)*55ms)}

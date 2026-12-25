@@ -3,7 +3,7 @@
 .card-front .face-art.living{background:radial-gradient(ellipse at 50% 38%,#fffdf6,#fff3da 75%);overflow:hidden}
 .world-icon .face-art.living{background:none}
 .critter,.critter-shadow{position:absolute;display:block}
-.critter{inset:0;background:url('assets/critters.webp?v=c7') 0 0/1000% 500% no-repeat;transform-origin:50% 92%;will-change:transform}
+.critter{inset:0;background:url('assets/critters.webp?v=c8') 0 0/1000% 500% no-repeat;transform-origin:50% 92%;will-change:transform}
 .critter-shadow{left:20%;right:20%;bottom:3%;height:9%;border-radius:50%;background:radial-gradient(ellipse,#4b2f1e70,transparent 70%)}
 .castle-menu .kingdom .world-icon{overflow:visible}
 .castle-menu .kingdom .world-icon .face-art{width:112%;height:112%;margin:-12% -6% 0;translate:var(--px,0) var(--py,0);filter:drop-shadow(0 7px 6px #0e1d358c)}
